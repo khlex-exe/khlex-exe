@@ -1,16 +1,18 @@
-## Hi there 👋
+# Hi, I'm Khaled Hamouda 👋
 
-<!--
-**khlex-exe/khlex-exe** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+2nd-year **Computer Science** student at **Tanta University**, focused on software engineering fundamentals, core CS coursework, and practical web & application development.
 
-Here are some ideas to get you started:
+### Tech Stack
+- **Languages:** Java · C++ · Python · JavaScript · HTML5 · CSS3
+- **Core CS:** Data Structures · Object-Oriented Programming (OOP) · Software Engineering
+- **Tools:** Git · GitHub · VS Code
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Featured Projects
+- **[Data Structures Messaging & Contact App](https://github.com/moaz-ayman-dev/Data_Structure_Project)** *(Collaborative, Java)* — Implemented `InboxManager` (PR #4): FIFO favorites queue (`Queue`/`LinkedList`), contact sorting by exchanged message count from a custom linked list, and sender-based inbox filtering.
+- **[The Garage — Automotive Showcase](https://github.com/khlex-exe/graduation-project)** ([Live Demo](https://khlex-exe.github.io/graduation-project/)) — Responsive single-page automotive showcase built with HTML5, CSS3 Grid, Bootstrap Icons, and GitHub Pages.
+
+### Certifications
+- **Web Design (Front End) — 48 Hours (Grade: Excellent)** · Mansoura University (Faculty of Science, in cooperation with ITC)
+
+### Connect
+- **LinkedIn:** [linkedin.com/in/khaled-hamouda-cs](https://www.linkedin.com/in/khaled-hamouda-cs)
