@@ -9,7 +9,7 @@
 
 ### Featured Projects
 - **[Data Structures Messaging & Contact App](https://github.com/moaz-ayman-dev/Data_Structure_Project)** *(Collaborative, Java)* — Implemented `InboxManager` (PR #4): FIFO favorites queue (`Queue`/`LinkedList`), contact sorting by exchanged message count from a custom linked list, and sender-based inbox filtering.
-- **[The Garage — Automotive Showcase](https://github.com/khlex-exe/graduation-project)** ([Live Demo](https://khlex-exe.github.io/graduation-project/)) — Responsive single-page automotive showcase built with HTML5, CSS3 Grid, Bootstrap Icons, and GitHub Pages.
+- **[The Garage — Interactive Automotive Showcase](https://github.com/khlex-exe/graduation-project)** ([Live Demo](https://khlex-exe.github.io/graduation-project/)) — Multi-page automotive showcase built with HTML5, CSS3 Grid, and Vanilla JavaScript featuring 3D `<model-viewer>` previews, video backgrounds, category filtering, `localStorage` favorites, and purchase/rental booking dialogs.
 
 ### Certifications
 - **Web Design (Front End) — 48 Hours (Grade: Excellent)** · Mansoura University (Faculty of Science, in cooperation with ITC)
